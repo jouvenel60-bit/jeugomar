@@ -186,7 +186,7 @@ function beep() {
 }
 function win(n, next) {
   beep();
-  show(`<div class="letter"><p>Je suis trop bien avec toi.</p><h1>BIEN OUEJ!!</h1><p>LEVEL ${n} UNLOCKED ⭐</p></div>`);
+  show(`<div class="letter"><h1>BIEN OUEJ!!</h1><p>LEVEL ${n} UNLOCKED ⭐</p></div>`);
   setTimeout(() => { setStep(n); next(); }, 1500);
 }
 home();
